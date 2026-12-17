@@ -1,10 +1,3 @@
-# Counter app
+Just a simple counter app i made for a course
 
-Inside this folder, run:
-
-    flutter create .
-    flutter pub get
-    flutter run
-
-`flutter create .` adds the android/ios/web folders and keeps the code in lib/.
-If it adds test/widget_test.dart, delete that file (it targets the template app).
+Eng. Mohamed Asam, if your reading this please don't flunk me out, and please star the repo
